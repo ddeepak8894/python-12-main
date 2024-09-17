@@ -1,0 +1,2 @@
+hi everyone!
+writing file in python is simple!
